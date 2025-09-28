@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MÁY TÍNH 6 CHỨC NĂNG VƯỢT TRỘI VŨ TRỤ</title>
+  <title>KEM ƠI!!!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>MÁY TÍNH 6 CHỨC NĂNG VƯỢT TRỘI VŨ TRỤ</h1>
+      <h2>KEM ƠI!!!</h2>
+    </header>
+<div class="subtitle">IU KEMM!!!</div>
+    <div class="tabs">
+      <button class="tab active" data-tab="add">Cộng</button>
+      <button class="tab" data-tab="sub">Trừ</button>
+      <button class="tab" data-tab="mul">Nhân</button>
+      <button class="tab" data-tab="div">Chia</button>
+      <button class="tab" data-tab="lin">PT bậc 1</button>
+      <button class="tab" data-tab="quad">PT bậc 2</button>
+    </div>
+
+    <div id="content">
+      <!-- Cộng -->
+      <section id="add" class="card" data-visible>
+        <input id="add-a" type="number" placeholder="a">
+        <input id="add-b" type="number" placeholder="b">
+        <button id="add-go">Tính cộng</button>
+        <div id="add-res" class="result">Kết quả: —</div>
+      </section>
+
+      <!-- Trừ -->
+      <section id="sub" class="card" style="display:none">
+        <input id="sub-a" type="number" placeholder="a">
+        <input id="sub-b" type="number" placeholder="b">
+        <button id="sub-go">Tính trừ</button>
+        <div id="sub-res" class="result">Kết quả: —</div>
+      </section>
+
+      <!-- Nhân -->
+      <section id="mul" class="card" style="display:none">
+        <input id="mul-a" type="number" placeholder="a">
+        <input id="mul-b" type="number" placeholder="b">
+        <button id="mul-go">Tính nhân</button>
+        <div id="mul-res" class="result">Kết quả: —</div>
+      </section>
+
+      <!-- Chia -->
+      <section id="div" class="card" style="display:none">
+        <input id="div-a" type="number" placeholder="a">
+        <input id="div-b" type="number" placeholder="b">
+        <button id="div-go">Tính chia</button>
+        <div id="div-res" class="result">Kết quả: —</div>
+      </section>
+
+      <!-- Phương trình bậc 1 -->
+      <section id="lin" class="card" style="display:none">
+        <input id="lin-a" type="number" placeholder="a (ax+b=0)">
+        <input id="lin-b" type="number" placeholder="b">
+        <button id="lin-go">Giải PT bậc 1</button>
+        <div id="lin-res" class="result">Nghiệm: —</div>
+      </section>
+
+      <!-- Phương trình bậc 2 -->
+      <section id="quad" class="card" style="display:none">
+        <input id="q-a" type="number" placeholder="a">
+        <input id="q-b" type="number" placeholder="b">
+        <input id="q-c" type="number" placeholder="c">
+        <button id="q-go">Giải PT bậc 2</button>
+        <div id="q-res" class="result">Nghiệm: —</div>
+      </section>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

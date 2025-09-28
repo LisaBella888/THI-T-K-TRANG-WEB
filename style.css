@@ -1,0 +1,86 @@
+body {
+ font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: #111;
+
+  /* Ảnh nền */
+  background: url("picture/5927911.gif") no-repeat center center fixed;
+  background-size: cover; /* cho ảnh phủ toàn màn hình */
+display: flex;
+justify-content: center; /* căn giữa nội dung */
+align-items: center; /* căn giữa nội dung */
+
+  
+}
+
+.wrap {
+  max-width: 800px;
+  margin: center;
+  color: aqua;
+}
+.subtitle {
+  max-width: 600px;
+  color: aqua;
+  margin-bottom: 20px;
+  text-align: center;
+  
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  color: #111; /* chữ tab bình thường */
+}
+
+.tab.active {
+  background: #2563eb;
+  color: #fff; /* khi active thì chữ trắng */
+  font-weight: bold;
+}
+
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  color: #111; /* đảm bảo chữ trong card màu đen */
+}
+
+input {
+  padding: 8px;
+  margin: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  color: #111;
+  background: #fff; /* tránh input bị nền trắng + chữ trắng */
+}
+
+button {
+  padding: 8px 12px;
+  margin: 6px 0;
+  border: none;
+  background: #2563eb;
+  color: #fff; /* chữ trên nút màu trắng */
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 10px;
+  padding: 8px;
+  background: #eef4ff;
+  border: 1px solid #ccd;
+  border-radius: 4px;
+  color: #111; /* chữ kết quả màu đen */
+}
